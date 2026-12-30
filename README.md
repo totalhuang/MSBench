@@ -52,7 +52,7 @@ Base set (250 scripts of 4 s and 8 s); scores in [0, 100], Final = mean of the f
 
 | # | System | Type | Open weights | VQ | DQ | SA | CSC | **Final** | 15 s Final |
 |---:|---|---|:---:|---:|---:|---:|---:|---:|---:|
-| 1 | MAGI-2 | Native multi-shot |  | 89.2 | 81.0 | 78.5 | 79.7 | **82.1** | 81.2 |
+| 1 | MAGI-2 | Native multi-shot | ✓ | 89.2 | 81.0 | 78.5 | 79.7 | **82.1** | 81.2 |
 | 2 | Seedance 2.0 | Native multi-shot |  | 83.9 | 77.0 | 73.6 | 84.0 | **79.6** | 79.2 |
 | 3 | MiniMax H3 | Native multi-shot | ✓ | 85.7 | 79.0 | 72.1 | 78.9 | **78.9** | 79.5 |
 | 4 | Kling 3.0 | Native multi-shot |  | 80.7 | 76.9 | 66.5 | 73.0 | **74.3** | 77.4 |
